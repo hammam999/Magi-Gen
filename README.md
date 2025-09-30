@@ -193,7 +193,7 @@ For experienced users:
 git clone https://github.com/yourusername/magi-gen.git && cd magi-gen && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && cp .env.example .env && echo "⚠️  Don't forget to add your GEMINI_API_KEY to .env file!" && python main.py
 ```
 <div align="right">
-  <button onclick="navigator.clipboard.writeText('git clone https://github.com/yourusername/magi-gen.git && cd magi-gen && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && cp .env.example .env && echo \"⚠️  Don\\'t forget to add your GEMINI_API_KEY to .env file!\" && python main.py')" style="background: none; border: none; cursor: pointer; font-size: 14px;">
+  <button onclick="navigator.clipboard.writeText('git clone https://github.com/hammam999/magi-gen.git && cd magi-gen && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && cp .env.example .env && echo \"⚠️  Don\\'t forget to add your GEMINI_API_KEY to .env file!\" && python main.py')" style="background: none; border: none; cursor: pointer; font-size: 14px;">
     📋 Copy All
   </button>
 </div>
@@ -413,19 +413,19 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 **Support**
 
-- **Documentation**: [Wiki](https://github.com/yourusername/magi-gen/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/magi-gen/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/magi-gen/discussions)
+- **Documentation**: [Wiki](https://github.com/hammam999/magi-gen/wiki)
+- **Issues**: [GitHub Issues](https://github.com/hammam999/magi-gen/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/hammam999/magi-gen/discussions)
 
 ---
 
 <div align="center">
   
-  ### Made with ❤️ by the Magi-Gen Team
+  ### Made with ❤️ by hammam999
   
   ⭐ **Star us on GitHub** — it helps!
   
-  [Report Bug](https://github.com/yourusername/magi-gen/issues) • [Request Feature](https://github.com/yourusername/magi-gen/issues)
+  [Report Bug](https://github.com/hammam999/magi-gen/issues) • [Request Feature](https://github.com/hammam999/magi-gen/issues)
   
 </div>
 
