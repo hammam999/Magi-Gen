@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Brain outline -->
+  <path d="M12 2C8.5 2 6 4.5 6 8C6 9 6.2 9.9 6.5 10.7C5.6 11.2 5 12.1 5 13.2C5 14.8 6.2 16.1 7.8 16.4C8.4 18.4 10.1 20 12.2 20C14.3 20 16 18.4 16.6 16.4C18.2 16.1 19.4 14.8 19.4 13.2C19.4 12.1 18.8 11.2 17.9 10.7C18.2 9.9 18.4 9 18.4 8C18.4 4.5 15.9 2 12.4 2H12Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+  
+  <!-- Neural network nodes -->
+  <circle cx="9" cy="8" r="1.5" fill="currentColor"/>
+  <circle cx="15" cy="8" r="1.5" fill="currentColor"/>
+  <circle cx="12" cy="11" r="1.5" fill="currentColor"/>
+  <circle cx="8" cy="14" r="1.2" fill="currentColor"/>
+  <circle cx="16" cy="14" r="1.2" fill="currentColor"/>
+  
+  <!-- Neural connections -->
+  <path d="M9 8L12 11M15 8L12 11M12 11L8 14M12 11L16 14M9 8L15 8" stroke="currentColor" stroke-width="1" opacity="0.6"/>
+  
+  <!-- AI sparkles -->
+  <path d="M6 5L7 6L6 7L5 6L6 5Z" fill="currentColor" opacity="0.8"/>
+  <path d="M18 6L19 7L18 8L17 7L18 6Z" fill="currentColor" opacity="0.8"/>
+  <path d="M20 12L21 13L20 14L19 13L20 12Z" fill="currentColor" opacity="0.8"/>
+</svg>

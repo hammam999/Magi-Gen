@@ -1,0 +1,118 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Animated gradient background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9">
+        <animate attributeName="stop-color" values="#0ea5e9;#6366f1;#a855f7;#0ea5e9" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#6366f1;#0ea5e9;#a855f7" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Drop shadow filter for banner -->
+    <filter id="bannerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="rgba(0,0,0,0.4)"/>
+    </filter>
+    
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Shimmer text gradient -->
+    <linearGradient id="shimmerGradient" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+      <animate attributeName="x1" values="-200%;100%" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with rounded corners + shadow -->
+  <rect width="1200" height="400" rx="40" ry="40" fill="url(#bgGradient)" filter="url(#bannerShadow)"/>
+  
+  <!-- Floating particles -->
+  <g>
+    <circle cx="200" cy="120" r="3" fill="white" opacity="0.6">
+      <animate attributeName="cy" values="120;80;120" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="300" r="5" fill="white" opacity="0.5">
+      <animate attributeName="cy" values="300;240;300" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="200" r="4" fill="white" opacity="0.7">
+      <animate attributeName="cy" values="200;160;200" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Logo -->
+  <g transform="translate(150,200)">
+    <circle r="65" fill="none" stroke="white" stroke-width="2" opacity="0.15"/>
+    <circle r="55" fill="none" stroke="white" stroke-width="1" opacity="0.1"/>
+    <rect x="-6" y="-30" width="12" height="60" rx="6" ry="6" fill="white" filter="url(#glow)"/>
+    <circle r="12" cy="-40" fill="white" filter="url(#glow)"/>
+  </g>
+  
+  <!-- Main title with shimmer -->
+  <text x="350" y="180" font-family="Segoe UI, sans-serif" font-size="80" font-weight="800" fill="url(#shimmerGradient)" filter="url(#glow)">
+    Magi-Gen
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="350" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="white" opacity="0.9">
+    AI-Powered Task-Magic File Generator
+  </text>
+  
+  <!-- Feature icons (rounded style) -->
+  <g transform="translate(350,280)" stroke="white" stroke-width="2" fill="none" opacity="0.9">
+    <!-- AI Brain -->
+    <g transform="translate(0,0)">
+      <circle r="28" fill="rgba(255,255,255,0.05)"/>
+      <circle r="20"/>
+      <path d="M -10,-5 Q -5,-10 0,-5 Q 5,-10 10,-5"/>
+    </g>
+    
+    <!-- Multi-agent -->
+    <g transform="translate(110,0)">
+      <circle r="28" fill="rgba(255,255,255,0.05)"/>
+      <rect x="-15" y="-15" width="30" height="30" rx="10" ry="10"/>
+      <circle cx="-5" cy="-5" r="3" fill="white"/>
+      <circle cx="5" cy="-5" r="3" fill="white"/>
+      <circle cx="0" cy="5" r="3" fill="white"/>
+    </g>
+    
+    <!-- Memory -->
+    <g transform="translate(220,0)">
+      <circle r="28" fill="rgba(255,255,255,0.05)"/>
+      <rect x="-15" y="-10" width="30" height="20" rx="6" ry="6"/>
+      <line x1="-10" y1="-5" x2="10" y2="-5"/>
+      <line x1="-10" y1="0" x2="10" y2="0"/>
+      <line x1="-10" y1="5" x2="10" y2="5"/>
+    </g>
+    
+    <!-- Speed (rounded triangle) -->
+    <g transform="translate(330,0)">
+      <circle r="28" fill="rgba(255,255,255,0.05)"/>
+      <path d="M -10,0 Q 0,-12 10,0 Q 0,12 -10,0 Z" fill="white" stroke="none"/>
+    </g>
+  </g>
+  
+  <!-- Decorative code elements -->
+  <g font-family="Courier New, monospace" font-size="14" fill="white" opacity="0.2">
+    <text x="900" y="100">&lt;task-magic&gt;</text>
+    <text x="920" y="120">generate()</text>
+    <text x="900" y="140">&lt;/task-magic&gt;</text>
+    
+    <text x="50" y="350">{ ai: "powered" }</text>
+    <text x="950" y="350">// Multi-Agent System</text>
+  </g>
+</svg>
+

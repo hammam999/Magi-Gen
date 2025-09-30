@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Multiple AI agents working together -->
+  
+  <!-- Agent 1 - Planner -->
+  <circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+  <circle cx="6" cy="5" r="0.8" fill="currentColor"/>
+  <circle cx="5.2" cy="6.5" r="0.5" fill="currentColor"/>
+  <circle cx="6.8" cy="6.5" r="0.5" fill="currentColor"/>
+  
+  <!-- Agent 2 - Generator -->
+  <circle cx="18" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+  <circle cx="18" cy="5" r="0.8" fill="currentColor"/>
+  <circle cx="17.2" cy="6.5" r="0.5" fill="currentColor"/>
+  <circle cx="18.8" cy="6.5" r="0.5" fill="currentColor"/>
+  
+  <!-- Agent 3 - Critic -->
+  <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+  <circle cx="6" cy="17" r="0.8" fill="currentColor"/>
+  <circle cx="5.2" cy="18.5" r="0.5" fill="currentColor"/>
+  <circle cx="6.8" cy="18.5" r="0.5" fill="currentColor"/>
+  
+  <!-- Central coordination hub -->
+  <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="2" fill="rgba(72, 165, 253, 0.2)"/>
+  <circle cx="12" cy="12" r="1" fill="currentColor"/>
+  
+  <!-- Connection lines between agents -->
+  <path d="M8.5 7.5L9.8 10.2M15.5 7.5L14.2 10.2M8.5 16.5L9.8 13.8M12 9.5L12 14.5" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Data flow indicators -->
+  <path d="M10 8L11 9M13 9L14 8M10 16L11 15M14 15L15 16" stroke="currentColor" stroke-width="1" opacity="0.8"/>
+  
+  <!-- AI enhancement sparkles -->
+  <path d="M2 2L3 3L2 4L1 3L2 2Z" fill="currentColor" opacity="0.7"/>
+  <path d="M22 2L23 3L22 4L21 3L22 2Z" fill="currentColor" opacity="0.7"/>
+  <path d="M2 22L3 23L2 24L1 23L2 22Z" fill="currentColor" opacity="0.7"/>
+  <path d="M22 20L23 21L22 22L21 21L22 20Z" fill="currentColor" opacity="0.7"/>
+</svg>
